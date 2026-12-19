@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "action-rovo",
   "version": "2.0.40-next.0",
   "description": "a sample app that defines a rovo agent and actions",
@@ -7,5 +8,38 @@
   "private": true,
   "dependencies": {
     "@forge/api": "^8.6.1-next.0"
+=======
+  "name": "my-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite optimize && vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "sync:rules": "node scripts/sync-rule-engine.mjs",
+    "check:rules": "node scripts/sync-rule-engine.mjs --check"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.109.0",
+    "@tailwindcss/vite": "^4.1.18",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^4.1.18"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^5.1.1",
+    "globals": "^16.5.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4",
+    "vite-plugin-svgr": "^4.5.0",
+    "vitest": "^4.1.12"
+>>>>>>> 36c8a3854533e0dd17d1b07d74e2e4dfc978a145
   }
 }
