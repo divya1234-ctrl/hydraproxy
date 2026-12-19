@@ -1,0 +1,11 @@
+{
+  "name": "action-rovo",
+  "version": "2.0.40-next.0",
+  "description": "a sample app that defines a rovo agent and actions",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "@forge/api": "^8.6.1-next.0"
+  }
+}
